@@ -11,11 +11,11 @@
     "./s3-asset-store": "./src/infrastructure/s3-asset-store.ts"
   },
   "dependencies": {
-    "@aws-sdk/client-s3": "3.1166.0",
+    "@aws-sdk/client-s3": "3.1186.0",
     "@pandocs/i18n": "workspace:*",
     "@pandocs/markdown": "workspace:*",
     "diff": "^9.0.0",
-    "fflate": "0.8.3",
+    "fflate": "0.8.4",
     "pg": "^8.21.0",
     "zod": "4.6.7"
   },
